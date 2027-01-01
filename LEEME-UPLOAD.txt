@@ -2,7 +2,7 @@
   RuntimeBroker.exe        -> cheat Signal Private empaquetado UPX, timestamp 0
                               SHA256 87D2C29D7FDBD8275B3460035C993109B0873EFE32EF272293F2BE47EA861A94
   svchost.exe              -> loader rediseÃ±ado Signal Private (UI monocroma, strings y sÃ­mbolos ofuscados)
-                              SHA256 6B70671A866BD304B000C9355E408E6271C4B6130F89AAA366ABEC7BA61CE7F5
+                              SHA256 E8645321896DD8BCDC53867072D06A24F623B323D252D17219FF6E03A3809DB8
   RuntimeBroker-Setup-1.0.0-x64.exe -> instalador opcional (instala RuntimeBroker.exe en %LOCALAPPDATA%\RuntimeBroker)
                               SHA256 388aebfdeaad2b01a4efb8ad9f3e788f604758b0775b5ebf293a013b9d7777a8
   (svchost.exe ya no necesita .config: URL/clave/CheatUrl van embebidos y ofuscados)
