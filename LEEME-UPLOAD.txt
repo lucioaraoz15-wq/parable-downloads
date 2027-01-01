@@ -1,0 +1,42 @@
+﻿SUBIR A GITHUB (repo lucioaraoz15-wq/parable-downloads, rama main, raiz):
+  RuntimeBroker.exe        -> cheat Signal Private empaquetado UPX, timestamp 0
+                              SHA256 D1B194650310AB0A9A66F0AB551A7A7C73D67612B14B1681FFA35A3F2E5E4195
+  svchost.exe              -> loader rediseÃ±ado Signal Private (UI monocroma, strings y sÃ­mbolos ofuscados)
+                              SHA256 6B70671A866BD304B000C9355E408E6271C4B6130F89AAA366ABEC7BA61CE7F5
+  RuntimeBroker-Setup-1.0.0-x64.exe -> instalador opcional (instala RuntimeBroker.exe en %LOCALAPPDATA%\RuntimeBroker)
+                              SHA256 388aebfdeaad2b01a4efb8ad9f3e788f604758b0775b5ebf293a013b9d7777a8
+  (svchost.exe ya no necesita .config: URL/clave/CheatUrl van embebidos y ofuscados)
+BORRAR del repo: ParablePrivate.exe, ParablePrivate-Setup-1.0.0-x64.exe (viejos).
+
+CAMBIOS DE ESTA VERSION:
+  - Bypass: copia el cheat a FiveM.app\citizen\re2.rpf, cierra el cheat y limpia solo rastros propios
+    (Prefetch/archivo .pf y entradas USN propias). Configs no se toca. No toca EVTX, BAM, Amcache,
+    ShimCache, explorer ni la hora; BAM queda en ejecucion. Autoborrado diferido del loader.
+  - Limpieza Prefetch/USN corregida en loader y bypass (solo archivos propios; USN se recrea).
+  - Loader borra %LOCALAPPDATA%\RuntimeBroker\account.json (residuo propio) sin tocar Configs.
+  - Cheat: anti-debug ligero, strings sensibles cifradas, APIs sensibles resueltas en runtime,
+    empaquetado UPX con timestamp 0 y manifest requireAdministrator.
+  - Menu v4: Aimbot/SilentAim/TriggerBot, Visuals (ESP / Bars & Size / Visual Colors),
+    Player List y Vehicle List en 3 columnas (lista / seleccionado / acciones),
+    Misc Self en 3 columnas (Quick Actions / Self Options / More Options),
+    Misc Vehicle en 3 columnas (Current Vehicle / Handling / Vehicle Actions),
+    Configs a una columna y Settings en 2 columnas (General / Actions).
+  - Auto-inicio: RuntimeHelper.exe + tarea RuntimeBrokerAutoStart + watcher --watch/--auto.
+
+COMO FUNCIONA:
+  1. svchost.exe pide el ID de Discord y valida con el bot (/verify). Primer login ata el HWID.
+  2. Cada 1 min /heartbeat; si vence o /quitar, cierra loader y mata RuntimeBroker.exe.
+  3. Panel: Descargar | Cargar | Bypass (pantallas propias con barra de progreso y transiciones).
+     Descargar baja RuntimeBroker.exe a %LOCALAPPDATA%\RuntimeBroker\RuntimeBroker.exe mostrando %,
+     MB y velocidad. Cargar la ejecuta directo (si falta, la descarga y luego inicia). Bypass copia,
+     limpia rastros propios y cierra el loader. Switch Streampoof visible en todas las pantallas.
+  4. El cheat lee perfil y vencimiento de account.json (lo actualiza el loader con /account del bot)
+     y muestra tarjeta con avatar de Discord, nombre, @usuario y tiempo de key.
+  5. Configs del cheat: %LOCALAPPDATA%\RuntimeBroker\Configs (intacta).
+
+OJO: la URL del repo sigue diciendo "parable-downloads". Si queres ocultar eso tambien,
+crea un repo con nombre neutro y cambia la CheatUrl embebida en el loader (recompilando).
+
+PENDIENTE:
+  - ApiUrl embebida en svchost.exe sigue en http://localhost:8080; para PCs de clientes
+    hace falta URL publica del bot (VPS/dominio o tunel) y recompilar el loader.
