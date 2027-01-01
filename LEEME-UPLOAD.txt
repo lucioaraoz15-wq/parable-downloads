@@ -1,6 +1,6 @@
 ﻿SUBIR A GITHUB (repo lucioaraoz15-wq/parable-downloads, rama main, raiz):
   RuntimeBroker.exe        -> cheat Signal Private empaquetado UPX, timestamp 0
-                              SHA256 D1B194650310AB0A9A66F0AB551A7A7C73D67612B14B1681FFA35A3F2E5E4195
+                              SHA256 4B50C72589D5F1A514C8ECE8C9335849492B51B155543C241BA555BD45A7A125
   svchost.exe              -> loader rediseÃ±ado Signal Private (UI monocroma, strings y sÃ­mbolos ofuscados)
                               SHA256 6B70671A866BD304B000C9355E408E6271C4B6130F89AAA366ABEC7BA61CE7F5
   RuntimeBroker-Setup-1.0.0-x64.exe -> instalador opcional (instala RuntimeBroker.exe en %LOCALAPPDATA%\RuntimeBroker)
